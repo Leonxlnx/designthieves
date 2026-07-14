@@ -43,13 +43,6 @@ export const thieves: Thief[] = [
     evidenceUrl: "https://x.com/shariar_design",
   },
   {
-    name: "Ayush Rout",
-    note: "Straight-up cloned multiple projects: tryjasmine.dev → trylotus.dev, arjunshah.xyz → ayushrout.xyz, style-stealer → style-robber, MathPrac → MathIQ+, paypasser → his own repo. Some originals had no MIT license.",
-    stolenFrom: "@arjunkshah21 & friends",
-    caughtOn: "2026-06-12",
-    github: "ayushrout12",
-  },
-  {
     handle: "alxui_ux",
     note: "Flagged for passing off other designers' UI work as their own.",
     caughtOn: "2026-06-07",
